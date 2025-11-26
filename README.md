@@ -2,7 +2,7 @@
 style="
 width: 100px;
 height: 100px;
-border-radius:30%;
+border-radius:30%; 
 border: 3px solid black;"/>
 <!DOCTYPE html>
 <html lang="en">
