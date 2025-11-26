@@ -39,8 +39,8 @@ border: 3px solid black;"/>
 <section class="about">
                  
 <article>
-<h2>About Me</h2>
-<p>
+<h2 align=center>About Me</h2>
+<p align=center>
 My name is Suha Almadi,
 and I am studying Front-End Programming at Sankta Maria Popular Secondary School.<br/>
 I am interested in developing web projects and building websites<br/> 
@@ -109,11 +109,11 @@ I have excellent communication skills and very high social intelligence.<br/>
 </div>
 
 <div id="footer">
-<h4>E-post: suhaalmadi93@gmail.com</h4>
+<h4 align=center>E-post: suhaalmadi93@gmail.com</h4>
 <a href="https://github.com/suhaalmadi93-design">GitHub</a> <br/>
 <a href="https://www.linkedin.com/in/suha-almadi-031265197/">linkedin</a> <br/>
 <a href="https://www.youtube.com/channel/UCTdW7tm4uDTT7Smvbvob2UQ">YouTube</a> <br/>
-<p>&copy; 2024 Suha Almadi. All rights reserved.</p> 
+<p  align=center>&copy; 2024 Suha Almadi. All rights reserved.</p> 
 </div>
 </div>
 </body>
