@@ -68,44 +68,6 @@ I have excellent communication skills and very high social intelligence.<br/>
 <li>Project 3: Lusia</li>
 </ul>
 </section>
-
-
-<section id="contact">
-<div class="project">
-<h2>my Projects</h2>
-<div class="project1">
-<img src="imges/cv.png" alt="CV-Website"/>
-<h3> CV-Website</h3>
-<p>My CV-Website</p>
-</div>
-<div class="project2">
-<img src="imges/personal.png" alt="Personal letter"/>
-<h3> Personal letter</h3>
-<p>My personal letter</p>
-</div>
-<div class="project3">
-<img src="imges/nyheter.png" alt="nyheter"/>
-<h3> nyheter</h3>
-<p>My News website</p>
-</div>
-<div class="project4">
-<img src="imges/salong.png" alt="salong"/>
-<h3> salong </h3>
-<p>My salong project </p>
-</div>
-<div class="project5">
-<img src="imges/it.png" alt="IT"/>
-<h3> IT</h3>
-<p>My IT website</p>
-</div>
-<div class="project6">
-<img src="imges/lusia.png" alt="Lusia"/>
-<h3>Lusia</h3>
-<p>My Lusia project</p>
-</div>
-</div>
-</section>
-
 </div>
 
 <div id="footer">
